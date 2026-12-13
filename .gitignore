@@ -1,0 +1,7 @@
+build/
+*.o
+*.d
+*.log
+savegame.txt
+.vscode/
+.idea/
