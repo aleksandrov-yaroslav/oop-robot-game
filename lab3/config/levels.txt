@@ -1,0 +1,39 @@
+LEVEL_COUNT 2
+LEVEL
+8 10
+##########
+#........#
+#..FF....#
+#..FF.~..#
+#....#...#
+#.~..#...#
+#........#
+##########
+PLAYER 1 1
+FACTORY 2 2 6
+ENEMY 5 7 1
+ENEMY 6 8 1
+STATUS 1 4 Shield
+STATUS 4 2 Burning
+STATUS 6 3 ItemPickup
+END_LEVEL
+LEVEL
+9 11
+###########
+#.........#
+#..##.~...#
+#.....FF..#
+#.....FF..#
+#..#......#
+#..#...#..#
+#.~.......#
+###########
+PLAYER 1 1
+FACTORY 3 6 5
+ENEMY 7 9 2
+ENEMY 2 8 2
+ENEMY 6 3 2
+STATUS 2 5 ItemPickup
+STATUS 5 5 Overload
+STATUS 7 2 Slow
+END_LEVEL
